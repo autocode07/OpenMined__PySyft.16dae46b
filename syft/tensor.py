@@ -1,10 +1,8 @@
 import numpy as np
 
 def _ensure_ndarray(arr):
-    if not isinstance(arr, np.ndarray):
-        arr = np.array(arr)
-
-    return arr
+    """TODO: Implement this function"""
+    return np.asarray(arr)
 
 class TensorBase(object):
     """
