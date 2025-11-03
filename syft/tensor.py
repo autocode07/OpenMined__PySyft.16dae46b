@@ -6,7 +6,7 @@ def _ensure_ndarray(arr):
 
     return arr
 
-class TensorBase(object):
+class TensorBase():
     """
     A base tensor class that perform basic element-wise operation such as
     addition, subtraction, multiplication and division
